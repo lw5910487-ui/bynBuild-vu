@@ -1,0 +1,213 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+/* ===== مدرستي VIP — themes ===== */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Amiri:wght@700&display=swap');
+
+html { direction: rtl; }
+body {
+  font-family: 'Tajawal', system-ui, sans-serif;
+  background: #f4f5f7;
+  min-height: 100dvh;
+}
+.font-display { font-family: 'Tajawal', sans-serif; }
+
+/* ثيم أساسي مشترك */
+.svip-shell { min-height: 100dvh; transition: background .4s ease; }
+
+/* ── المديرة: أسود ملكي + ذهبي ── */
+.theme-principal {
+  --bg: #0c0a09;
+  --bg2: #1c1917;
+  --card: #171412;
+  --ink: #f5f0e8;
+  --muted: #a8a29e;
+  --accent: #d4af37;
+  --accent2: #f3d27a;
+  --accent-ink: #1c1607;
+  --ring: rgba(212,175,55,.45);
+}
+/* ── المعلمون: أزرق فاتح ── */
+.theme-teacher_male {
+  --bg: #eef5fc;
+  --bg2: #dcebfd;
+  --card: #ffffff;
+  --ink: #0f2d4d;
+  --muted: #5b7a9c;
+  --accent: #2563eb;
+  --accent2: #7db4f5;
+  --accent-ink: #ffffff;
+  --ring: rgba(37,99,235,.3);
+}
+/* ── المعلمات: وردي ناعم ── */
+.theme-teacher_female {
+  --bg: #fdf1f5;
+  --bg2: #fbe0ea;
+  --card: #ffffff;
+  --ink: #571b38;
+  --muted: #a46584;
+  --accent: #e0447c;
+  --accent2: #f5a3c2;
+  --accent-ink: #ffffff;
+  --ring: rgba(224,68,124,.3);
+}
+
+.theme-principal.svip-shell, .theme-principal .svip-shell {
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(212,175,55,.14), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgba(212,175,55,.08), transparent 55%),
+    linear-gradient(180deg, #0c0a09, #14100c);
+  color: var(--ink);
+}
+.theme-teacher_male.svip-shell, .theme-teacher_male .svip-shell {
+  background: linear-gradient(180deg, #eef5fc 0%, #dcebfd 100%);
+  color: var(--ink);
+}
+.theme-teacher_female.svip-shell, .theme-teacher_female .svip-shell {
+  background: linear-gradient(180deg, #fdf1f5 0%, #fbe0ea 100%);
+  color: var(--ink);
+}
+
+.svip-card {
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px -12px rgba(0,0,0,.18);
+}
+.theme-principal .svip-card {
+  background: linear-gradient(160deg, #1d1812, #131009);
+  border-color: rgba(212,175,55,.35);
+  box-shadow: 0 14px 40px -14px rgba(212,175,55,.22);
+}
+
+.svip-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 44px; padding: .65rem 1.4rem; border-radius: .9rem;
+  font-weight: 800; cursor: pointer; border: none;
+  transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
+}
+.svip-btn:active { transform: scale(.96); }
+.svip-btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: var(--accent-ink);
+  box-shadow: 0 8px 20px -8px var(--ring);
+}
+.svip-btn-primary:hover { transform: translateY(-2px); }
+.svip-btn-ghost {
+  background: transparent; color: var(--ink);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 40%, transparent);
+}
+.svip-btn-ghost:hover { border-color: var(--accent); }
+.svip-btn-danger {
+  background: color-mix(in srgb, #dc2626 12%, transparent);
+  color: #dc2626; border: 1.5px solid color-mix(in srgb, #dc2626 35%, transparent);
+}
+
+.svip-input {
+  width: 100%; min-height: 46px; border-radius: .8rem; padding: .6rem 1rem;
+  background: color-mix(in srgb, var(--card) 70%, var(--bg));
+  border: 1.5px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  color: var(--ink); font-family: inherit; font-size: 1rem; outline: none;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+.svip-input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--ring); }
+
+.svip-chip {
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .3rem .8rem; border-radius: 999px; font-size: .82rem; font-weight: 700;
+}
+.chip-present { background: #dcfce7; color: #166534; }
+.chip-absent  { background: #fee2e2; color: #991b1b; }
+.chip-late    { background: #fef9c3; color: #854d0e; }
+.theme-principal .chip-present { background: rgba(34,197,94,.15); color: #86efac; }
+.theme-principal .chip-absent  { background: rgba(239,68,68,.15); color: #fca5a5; }
+.theme-principal .chip-late    { background: rgba(234,179,8,.15); color: #fde68a; }
+
+/* دخول متدرج */
+@keyframes svip-rise { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+.rise { animation: svip-rise .5s cubic-bezier(.2,.8,.3,1) both; }
+.rise-1 { animation-delay: .05s; } .rise-2 { animation-delay: .14s; } .rise-3 { animation-delay: .23s; }
+
+@keyframes svip-shine { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+.gold-title {
+  background: linear-gradient(90deg, #d4af37 20%, #fff3c4 40%, #d4af37 60%);
+  background-size: 200% auto;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: svip-shine 4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .gold-title { animation: none; }
+}
